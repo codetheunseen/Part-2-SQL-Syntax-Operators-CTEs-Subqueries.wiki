@@ -1,5 +1,3 @@
-## **CTEs & SUBQUERIES**
-
 ### **CTE (Common Table Expression)**  
 A CTE is a temporary result set that you can reference within a `SELECT`, `INSERT`, `UPDATE`, or `DELETE` statement. It is defined using the `WITH` keyword.
 
