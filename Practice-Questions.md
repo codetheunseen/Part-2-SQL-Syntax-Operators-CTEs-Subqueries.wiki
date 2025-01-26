@@ -13,4 +13,5 @@
 11. Using a CTE, calculate the number of movies released each year.
 
 ## Use this table to answer the above mentioned questions.
-Copy paste the imdb sql file mentioned to create a database & table then write a queries to answer above questions.
+Copy the `imdb database` file mentioned to create a database & table then write a queries to answer above questions.
+[imdb Database](https://github.com/codetheunseen/Part-2-SQL-Syntax-Operators-CTEs-Subqueries/blob/main/imdb%20Database.sql)
