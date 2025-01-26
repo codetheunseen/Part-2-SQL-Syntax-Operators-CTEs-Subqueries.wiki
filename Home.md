@@ -1,4 +1,4 @@
-# SQL Syntax and Descriptions
+# SQL Syntax, Order of execution
 
 ## **DESCRIBE**
 The `DESCRIBE` function in SQL (or `DESC`) is used to display the structure of a table, including details about its columns, data types, constraints, and other metadata.
